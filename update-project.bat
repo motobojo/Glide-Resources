@@ -1,0 +1,1 @@
+PowerShell -ExecutionPolicy Bypass -File .\update-project.ps1
